@@ -109,7 +109,7 @@ def info():
         "implementation": implementation_info,
         "system_ssl": system_ssl_info,
         "using_pyopenssl": pyopenssl is not None,
-        "using_charset_normalizer": chardet is None,
+        "using_charset_normalizer": charset_normalizer is not None,
         "pyOpenSSL": pyopenssl_info,
         "urllib3": urllib3_info,
         "chardet": chardet_info,
